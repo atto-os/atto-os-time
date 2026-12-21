@@ -1,0 +1,8 @@
+[package]
+name = "attos-time"
+version = "0.1.0"
+edition = "2021"
+description = "Monotonic tick clock, checked duration arithmetic and deadline comparison for AttoOS"
+license = "MIT"
+
+[dependencies]
